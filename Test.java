@@ -3,7 +3,7 @@ public class Test {
     static void add()
     {
         int a=20;
-        int b=45;
+        int b=50;
         int res=a+b;
         System.out.println("the result is " +res);
     }
