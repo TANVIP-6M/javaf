@@ -4,8 +4,8 @@ public class Test {
     {
         int a=20;
         int b=50;
-        int res=a+b;
-        System.out.println("the result is " +res);
+        int result=a+b;
+        System.out.println("the result is " +result);
     }
     public static void main(String[] args)
     {
